@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lista de Estoque</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+  <h1>Lista de Compras</h1>
+  <button class="big" type="button" data-store="armazem"><span>🛒</span>Armazém</button>
+  <button class="big" type="button" data-store="casa"><span>🥬</span>Casa das frutas</button>
+</main>
+<main id="app" hidden>
+  <div class="top"><button id="back" type="button">← Início</button><h1 id="title"></h1></div>
+  <button id="addbtn" type="button">+ Adicionar produto</button>
+  <div class="card" id="panel">
+    <input type="text" id="pn" placeholder="Nome do produto">
+    <select id="pc"></select>
+    <select id="pu"></select>
+    <div class="btns"><button type="button" id="pcancel">Cancelar</button><button type="button" class="go" id="pgo">Adicionar</button></div>
+  </div>
+  <div id="form"></div>
+  <h2>Sua lista</h2>
+  <div class="card"><pre class="preview" id="out"></pre></div>
+  <button id="cmpbtn" type="button">Comparar com o último pedido</button>
+  <h2>Último pedido salvo</h2>
+  <div class="card"><div class="meta" id="lastmeta"></div><pre class="preview" id="lastout"></pre><button type="button" id="copylast">Copiar pedido salvo</button></div>
+  <div class="bar">
+    <button id="clear" type="button">Limpar</button>
+    <button id="save" type="button">Salvar pedido</button>
+    <button id="copy" type="button">Copiar lista</button>
+  </div>
+</main>
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="sheet">
+    <div class="sh"><h3>Comparar pedidos</h3><button type="button" id="mclose">Fechar</button></div>
+    <div class="tabs"><button type="button" data-tab="diff" class="on">Diferença</button><button type="button" data-tab="side">Lado a lado</button></div>
+    <div class="mbody" id="mbody"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
