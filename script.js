@@ -1,6 +1,6 @@
 var $=function(id){return document.getElementById(id)};
-var UN=["kg","g","unidades","pacotes","caixas","latas","litros","potes","sacos","fardos","dúzias","maços","caixinhas","bandejas","cabeças","médios"];
-var SING={unidades:"unidade",pacotes:"pacote",caixas:"caixa",latas:"lata",litros:"litro",potes:"pote",sacos:"saco",fardos:"fardo","dúzias":"dúzia","maços":"maço",caixinhas:"caixinha",bandejas:"bandeja","cabeças":"cabeça","médios":"médio"};
+var UN=["kg","g","unidades","palma","pacotes","caixas","latas","litros","potes","sacos","fardos","dúzias","maços","caixinhas","bandejas","cabeças","médios"];
+var SING={unidades:"unidade",palma:"palma",pacotes:"pacote",caixas:"caixa",latas:"lata",litros:"litro",potes:"pote",sacos:"saco",fardos:"fardo","dúzias":"dúzia","maços":"maço",caixinhas:"caixinha",bandejas:"bandeja","cabeças":"cabeça","médios":"médio"};
 var UNSING={};Object.keys(SING).forEach(function(k){UNSING[SING[k]]=k});
 function mk(defs){return defs.map(function(d){return{t:d[0],i:d[2].map(function(s){var p=s.split("|");return[p[0],p[1]||d[1]]})}})}
 var STORES={
